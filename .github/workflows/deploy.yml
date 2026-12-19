@@ -38,6 +38,9 @@ jobs:
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          # Enables Pages with GitHub Actions as the source if it is not set yet.
+          enablement: true
 
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
